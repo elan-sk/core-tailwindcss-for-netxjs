@@ -1,0 +1,35 @@
+/*==================================================
+  Typography:
+==================================================*/
+@theme {
+  /* Se crean tipografía responsiva con la función
+    Dejo herramienta para calcular lo tamaños":
+    https://elan-sk.github.io/calculadora-clamp-css/
+  */
+  --text-h1: clamp(2.5rem, 2.151rem + 0.97vw, 3rem); /*40-48px*/
+  --text-h2: clamp(2rem, 1.651rem + 0.97vw, 2.5rem); /*32-40px*/
+  --text-h3: clamp(1.5rem, 1.151rem + 0.97vw, 2rem); /*24-32px*/
+  --text-h4: clamp(1.25rem, 1.075rem + 0.49vw, 1.5rem); /*20-24px*/
+  --text-h5: clamp(1.125rem, 1.038rem + 0.24vw, 1.25rem); /*18-20px*/
+  --text-h6: clamp(1rem, 0.912rem + 0.24vw, 1.125rem); /*16-18px*/
+  --text-header: clamp(1.25rem, 1.075rem + 0.49vw, 1.5rem); /*20-24px*/
+  --text-button: clamp(1rem, 0.825rem + 0.49vw, 1.25rem); /*16-20px*/
+  --text-base: clamp(1rem, 0.825rem + 0.49vw, 1.25rem); /*16-20px*/
+  --text-small: clamp(0.75rem, 0.662rem + 0.24vw, 0.875rem); /*12-14px*/
+}
+
+
+/* Se crean las clase de utilidad */
+@utility text-h1 {
+  @apply font-serif text-balance text-center font-bold leading-tight mb-6;
+  font-size: var(--text-h1);}
+@utility text-h2 { @apply text-h1; font-size: var(--text-h2);}
+@utility text-h3 { @apply text-h2; font-size: var(--text-h3); }
+@utility text-h4 { @apply text-h3; font-size: var(--text-h4); }
+@utility text-h5 { @apply text-h4 text-left; font-size: var(--text-h5); }
+@utility text-h6 { @apply text-h5 text-left; font-size: var(--text-h6); }
+@utility text-header { @apply font-sans font-semibold text-balance mb-6; font-size: var(--text-header); }
+@utility text-button { @apply text-header; font-size: var(--text-button); }
+@utility text-base { @apply text-button font-normal text-wrap; font-size: var(--text-base); }
+@utility text-small { @apply text-base; font-size: var(--text-small); }
+

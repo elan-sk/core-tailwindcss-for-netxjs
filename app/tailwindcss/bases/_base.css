@@ -1,0 +1,47 @@
+/*==================================================
+  B A S E S : Maquetado básico
+==================================================*/
+
+@layer base {
+  :is(body, html) { @apply scroll-smooth }
+  html { @apply bg-background text-[14px] 2xl:text-[16px] }
+  body { @apply text-base overflow-x-hidden }
+
+  h1 {@apply text-h1; }
+  h2 {@apply text-h2; }
+  h3 {@apply text-h3; }
+  h4 {@apply text-h4; }
+  h5 {@apply text-h5; }
+  h6 {@apply text-h6; }
+
+  * + :is(h1, h2, h3, h4, h5, h6) {
+    @apply mt-6;
+  }
+
+  header { @apply mb-3; }
+
+  p { @apply mb-6 leading-relaxed text-base; }
+  :is(b, strong) { @apply font-bold; }
+  :is(em, i) { @apply italic; }
+  :is(a, button) { @apply text-button underline; }
+
+  ul { @apply pl-0 list-none; }
+  ol { @apply mb-4 pl-8 list-decimal; }
+  li { @apply mb-1; }
+
+  code { @apply px-1.5 py-0.5 rounded text-sm font-mono; }
+  pre { @apply p-4 rounded-lg overflow-x-auto mb-4; }
+  pre code { @apply p-0 whitespace-pre-line; }
+  blockquote { @apply border-l-4 pl-4 my-4 italic; }
+
+  hr { @apply border-0 border-t my-8; }
+  table { @apply w-full border-collapse mb-4; }
+  :is(th, td) { @apply border p-2 text-left; }
+  th { @apply font-semibold; }
+
+  section {
+    padding-top: clamp(3.75rem, 2.4rem + 3.6vw, 5.625rem);
+    padding-bottom: clamp(4.5rem, 3.6rem + 3vw, 6.25rem);
+    padding-inline: 0;
+  }
+}

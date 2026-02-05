@@ -1,0 +1,100 @@
+/*==================================================
+  RESET BUTTONS
+==================================================*/
+@layer base {
+  /* Reseteo básico */
+  :is(a, button) {
+    @apply
+        !no-underline !font-semibold
+        text-button transition-colors duration-100
+        text-secondary-dk hover:text-tertiary;
+    & span { @apply z-10; }
+  }
+  :is(.btn-primary, .btn-secondary, .btn-tertiary) {
+    @apply
+        border-3 rounded-full
+        inline-flex flex-center
+        max-w-px-400 px-px-27 py-px-12
+        duration-500 transition-all ease-in-out
+  }
+}
+
+
+/*==================================================
+  BUTTON PRIMARY
+==================================================*/
+@layer components {
+  .btn-primary {
+    @apply bg-primary !text-white border-primary relative;
+    &:before {
+      @apply
+        block content-['']
+        duration-200
+        origin-center
+        position-center
+        size-px
+        rounded-full
+        transition-all
+        ease-in-out
+    }
+    &:hover, &:active, &:focus {
+      @apply !text-primary;
+      &::before {
+        @apply aspect-square bg-primary-lt size-[calc(100%_+_9px)]
+      }
+    }
+  }
+}
+
+
+/*==================================================
+  BUTTON SECONDARY
+==================================================*/
+@layer components {
+  .btn-secondary {
+    @apply bg-transparent !text-secondary-dk border-secondary-dk relative;
+    &:before {
+      @apply
+        block content-['']
+        duration-200
+        origin-center
+        position-center
+        size-px
+        rounded-full
+        transition-all
+        ease-in-out
+    }
+    &:hover, &:active, &:focus {
+      @apply !text-white;
+      &::before {
+        @apply aspect-square bg-secondary-dk size-[calc(100%_+_9px)]
+      }
+    }
+  }
+}
+
+/*==================================================
+  BUTTON TERTIARY
+==================================================*/
+@layer components {
+  .btn-tertiary {
+    @apply bg-transparent !text-tertiary border-tertiary relative;
+    &:before {
+      @apply
+        block content-['']
+        duration-200
+        origin-center
+        position-center
+        size-px
+        rounded-full
+        transition-all
+        ease-in-out
+    }
+    &:hover, &:active, &:focus {
+      @apply !text-black;
+      &::before {
+        @apply aspect-square bg-tertiary size-[calc(100%_+_9px)]
+      }
+    }
+  }
+}
