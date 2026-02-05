@@ -1,0 +1,1 @@
+# core-tailwindcss-for-netxjs
